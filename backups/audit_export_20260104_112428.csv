@@ -1,0 +1,14 @@
+id,username,action,details,created_at
+13,admin,product.update,"{""id"": 5, ""name"": ""dell 3870 core i7"", ""quantity"": 30, ""price"": 30000.0}",2026-01-04T11:21:46.622410
+12,system,user.create,"{""username"": ""staff"", ""role"": ""staff""}",2026-01-04T00:18:39.633870
+11,system,user.create,"{""username"": ""admin"", ""role"": ""admin""}",2026-01-04T00:18:39.620318
+10,,payment.record,"{""id"": 11, ""customer_id"": 1, ""amount"": 25}",2026-01-04T00:17:41.734885
+9,,sale.record,"{""sale_id"": 9, ""product_id"": 5, ""customer_id"": 1, ""quantity"": 1, ""total"": 0.0, ""payment"": 50, ""balance"": -50.0}",2026-01-04T00:17:41.637234
+8,,payment.record,"{""id"": 10, ""customer_id"": 1, ""amount"": 50}",2026-01-04T00:17:41.534512
+7,,payment.record,"{""id"": 9, ""customer_id"": 1, ""amount"": 25}",2026-01-04T00:17:20.316054
+6,,sale.record,"{""sale_id"": 8, ""product_id"": 5, ""customer_id"": 1, ""quantity"": 1, ""total"": 0.0, ""payment"": 50, ""balance"": -50.0}",2026-01-04T00:17:20.247807
+5,,payment.record,"{""id"": 8, ""customer_id"": 1, ""amount"": 50}",2026-01-04T00:17:20.167612
+4,system,user.create,"{""username"": ""staff"", ""role"": ""staff""}",2026-01-04T00:13:36.821806
+3,system,user.create,"{""username"": ""admin"", ""role"": ""admin""}",2026-01-04T00:13:36.809491
+2,,user.create,"{""username"": ""staff"", ""role"": ""staff""}",2026-01-04T00:04:58.397185
+1,,user.create,"{""username"": ""admin"", ""role"": ""admin""}",2026-01-04T00:04:58.386012

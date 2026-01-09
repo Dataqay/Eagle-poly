@@ -1,0 +1,50 @@
+id,username,action,details,created_at
+49,,payment.record,"{""id"": 28, ""customer_id"": 1, ""amount"": 25}",2026-01-04T16:40:06.566698
+48,,sale.record,"{""sale_id"": 18, ""product_id"": 5, ""customer_id"": 1, ""quantity"": 1, ""total"": 30000.0, ""payment"": 50, ""balance"": 29950.0}",2026-01-04T16:40:06.444316
+47,,payment.record,"{""id"": 27, ""customer_id"": 1, ""amount"": 50}",2026-01-04T16:40:06.370076
+46,,payment.apply,"{""payment_id"": 26, ""customer_id"": 1, ""amount"": 31500.0, ""allocations"": [[2, 2400.0], [5, 29100.0]]}",2026-01-04T16:31:52.535765
+45,,sale.record,"{""sale_id"": 17, ""product_id"": 5, ""customer_id"": 1, ""quantity"": 1, ""total"": 30000.0, ""payment"": 9000.0, ""balance"": 21000.0}",2026-01-04T16:31:52.390070
+44,,payment.record,"{""id"": 25, ""customer_id"": 1, ""amount"": 9000.0}",2026-01-04T16:31:52.293404
+43,,sale.record,"{""sale_id"": 16, ""product_id"": 5, ""customer_id"": 1, ""quantity"": 1, ""total"": 30000.0, ""payment"": 9000.0, ""balance"": 21000.0}",2026-01-04T16:31:52.154118
+42,,payment.record,"{""id"": 24, ""customer_id"": 1, ""amount"": 9000.0}",2026-01-04T16:31:52.089032
+41,,sale.record,"{""sale_id"": 15, ""product_id"": 5, ""customer_id"": 1, ""quantity"": 1, ""total"": 30000.0, ""payment"": 9000.0, ""balance"": 21000.0}",2026-01-04T16:31:51.971733
+40,,payment.record,"{""id"": 23, ""customer_id"": 1, ""amount"": 9000.0}",2026-01-04T16:31:51.912038
+39,admin,payment.record,"{""id"": 22, ""customer_id"": 1, ""amount"": 29950.0}",2026-01-04T16:28:57.936038
+38,system,user.create,"{""username"": ""staff"", ""role"": ""staff""}",2026-01-04T16:27:37.048310
+37,system,user.create,"{""username"": ""admin"", ""role"": ""admin""}",2026-01-04T16:27:37.032883
+36,admin,sale.add_debt,"{""sale_id"": 14, ""customer_id"": 1, ""amount"": 300.0}",2026-01-04T13:59:25.057379
+35,system,user.create,"{""username"": ""staff"", ""role"": ""staff""}",2026-01-04T13:57:17.944207
+34,system,user.create,"{""username"": ""admin"", ""role"": ""admin""}",2026-01-04T13:57:17.933082
+33,,payment.record,"{""id"": 21, ""customer_id"": 1, ""amount"": 25}",2026-01-04T13:47:03.490615
+32,,sale.record,"{""sale_id"": 13, ""product_id"": 5, ""customer_id"": 1, ""quantity"": 1, ""total"": 30000.0, ""payment"": 50, ""balance"": 29950.0}",2026-01-04T13:47:03.420510
+31,,payment.record,"{""id"": 20, ""customer_id"": 1, ""amount"": 50}",2026-01-04T13:47:03.357793
+30,admin,payment.record,"{""id"": 19, ""customer_id"": 1, ""amount"": 29950.0}",2026-01-04T13:24:04.889535
+29,,payment.record,"{""id"": 18, ""customer_id"": 1, ""amount"": 25}",2026-01-04T12:57:42.632865
+28,,sale.record,"{""sale_id"": 12, ""product_id"": 5, ""customer_id"": 1, ""quantity"": 1, ""total"": 30000.0, ""payment"": 50, ""balance"": 29950.0}",2026-01-04T12:57:42.486851
+27,,payment.record,"{""id"": 17, ""customer_id"": 1, ""amount"": 50}",2026-01-04T12:57:42.376675
+26,admin,payment.record,"{""id"": 16, ""customer_id"": 1, ""amount"": 29950.0}",2026-01-04T12:52:33.833523
+25,system,user.create,"{""username"": ""staff"", ""role"": ""staff""}",2026-01-04T12:51:54.075030
+24,system,user.create,"{""username"": ""admin"", ""role"": ""admin""}",2026-01-04T12:51:54.058385
+23,,payment.record,"{""id"": 15, ""customer_id"": 1, ""amount"": 25}",2026-01-04T12:49:45.150212
+22,,sale.record,"{""sale_id"": 11, ""product_id"": 5, ""customer_id"": 1, ""quantity"": 1, ""total"": 30000.0, ""payment"": 50, ""balance"": 29950.0}",2026-01-04T12:49:45.030607
+21,,payment.record,"{""id"": 14, ""customer_id"": 1, ""amount"": 50}",2026-01-04T12:49:44.945733
+20,system,user.create,"{""username"": ""staff"", ""role"": ""staff""}",2026-01-04T12:41:52.644786
+19,system,user.create,"{""username"": ""admin"", ""role"": ""admin""}",2026-01-04T12:41:52.625790
+18,,payment.record,"{""id"": 13, ""customer_id"": 1, ""amount"": 25}",2026-01-04T12:26:26.882742
+17,,sale.record,"{""sale_id"": 10, ""product_id"": 5, ""customer_id"": 1, ""quantity"": 1, ""total"": 30000.0, ""payment"": 50, ""balance"": 29950.0}",2026-01-04T12:26:26.790632
+16,,payment.record,"{""id"": 12, ""customer_id"": 1, ""amount"": 50}",2026-01-04T12:26:26.419230
+15,system,user.create,"{""username"": ""staff"", ""role"": ""staff""}",2026-01-04T12:16:29.637857
+14,system,user.create,"{""username"": ""admin"", ""role"": ""admin""}",2026-01-04T12:16:29.620285
+13,admin,product.update,"{""id"": 5, ""name"": ""dell 3870 core i7"", ""quantity"": 30, ""price"": 30000.0}",2026-01-04T11:21:46.622410
+12,system,user.create,"{""username"": ""staff"", ""role"": ""staff""}",2026-01-04T00:18:39.633870
+11,system,user.create,"{""username"": ""admin"", ""role"": ""admin""}",2026-01-04T00:18:39.620318
+10,,payment.record,"{""id"": 11, ""customer_id"": 1, ""amount"": 25}",2026-01-04T00:17:41.734885
+9,,sale.record,"{""sale_id"": 9, ""product_id"": 5, ""customer_id"": 1, ""quantity"": 1, ""total"": 0.0, ""payment"": 50, ""balance"": -50.0}",2026-01-04T00:17:41.637234
+8,,payment.record,"{""id"": 10, ""customer_id"": 1, ""amount"": 50}",2026-01-04T00:17:41.534512
+7,,payment.record,"{""id"": 9, ""customer_id"": 1, ""amount"": 25}",2026-01-04T00:17:20.316054
+6,,sale.record,"{""sale_id"": 8, ""product_id"": 5, ""customer_id"": 1, ""quantity"": 1, ""total"": 0.0, ""payment"": 50, ""balance"": -50.0}",2026-01-04T00:17:20.247807
+5,,payment.record,"{""id"": 8, ""customer_id"": 1, ""amount"": 50}",2026-01-04T00:17:20.167612
+4,system,user.create,"{""username"": ""staff"", ""role"": ""staff""}",2026-01-04T00:13:36.821806
+3,system,user.create,"{""username"": ""admin"", ""role"": ""admin""}",2026-01-04T00:13:36.809491
+2,,user.create,"{""username"": ""staff"", ""role"": ""staff""}",2026-01-04T00:04:58.397185
+1,,user.create,"{""username"": ""admin"", ""role"": ""admin""}",2026-01-04T00:04:58.386012

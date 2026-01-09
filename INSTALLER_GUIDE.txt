@@ -1,0 +1,40 @@
+
+CMS STOCK MANAGER - WINDOWS INSTALLER GUIDE
+============================================
+
+✓ The executable has been created: dist/CMS_Stock_Manager.exe
+
+INSTALLATION OPTIONS:
+
+Option 1: Portable Version (Recommended for Testing)
+- Copy the entire 'dist' folder to your desired location
+- Run CMS_Stock_Manager.exe
+- Data will be stored in the app directory
+
+Option 2: Installed Version (Recommended for Production)
+- Download and install Inno Setup: https://jrsoftware.org/isdl.php
+- Use the provided setup script to create a full installer
+- This will add shortcuts and configure default paths
+
+SYSTEM REQUIREMENTS:
+- Windows 7 or later (32-bit or 64-bit)
+- 100 MB free disk space
+- No internet required (offline operation)
+
+FIRST RUN:
+- Login with default credentials:
+  * Username: admin
+  * Password: admin123
+- Or: staff / staff123
+
+DATA LOCATION:
+- Database: database/database.db
+- Receipts: receipts/
+- Backups: backups/
+
+TROUBLESHOOTING:
+- If antivirus blocks the exe, add it to whitelist
+- If window doesn't appear, check Windows Defender settings
+- Delete database/database.db to reset the app
+
+For support, contact: your_email@domain.com
