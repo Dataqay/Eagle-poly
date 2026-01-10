@@ -4,7 +4,6 @@ Build script for creating a Windows installer for the CMS app using PyInstaller.
 Run this script to generate the executable: python build_windows_app.py
 """
 
-import os
 import sys
 import shutil
 import subprocess

@@ -51,7 +51,6 @@ def _draw_header(c, width, height, margin):
     y -= 5
     return y
 
-
 def _draw_divider_line(c, x1, x2, y, style="solid", dash_length=3):
     """Draw a divider line (solid or dashed)"""
     if style == "dashed":
@@ -60,7 +59,6 @@ def _draw_divider_line(c, x1, x2, y, style="solid", dash_length=3):
     c.setStrokeColor(colors.HexColor("#333333"))
     c.line(x1, y, x2, y)
     c.setDash()  # Reset to solid
-
 
 def _draw_label_value(c, label, value, y, x_label, x_value, width, font_size=10, 
                       label_bold=False, color=colors.black):
@@ -72,7 +70,6 @@ def _draw_label_value(c, label, value, y, x_label, x_value, width, font_size=10,
     c.drawRightString(x_value, y, value)
     c.setFillColor(colors.black)
     return y - 15
-
 
 def _format_currency(amount):
     """Format amount as Nigerian Naira with proper formatting"""
@@ -115,10 +112,7 @@ def generate_receipt(
     """
     ensure_directories()
     timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
-    safe_name = re.sub(r'[^A-Za-z0-9_-]', '_', str(customer_name or 'unknown'))
-    cust_dir = RECEIPTS_DIR / safe_name
-    cust_dir.mkdir(parents=True, exist_ok=True)
-    filename = cust_dir / f"receipt_{receipt_id}_{timestamp}.pdf"
+    filename = RECEIPTS_DIR / f"receipt_{receipt_id}_{timestamp}.pdf"
 
     c = canvas.Canvas(str(filename), pagesize=A4)
     width, height = A4
@@ -266,10 +260,7 @@ def generate_payment_receipt(payment_id, customer_name, amount, new_balance):
     """
     ensure_directories()
     timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
-    safe_name = re.sub(r'[^A-Za-z0-9_-]', '_', str(customer_name or 'unknown'))
-    cust_dir = RECEIPTS_DIR / safe_name
-    cust_dir.mkdir(parents=True, exist_ok=True)
-    filename = cust_dir / f"payment_{payment_id}_{timestamp}.pdf"
+    filename = RECEIPTS_DIR / f"payment_{payment_id}_{timestamp}.pdf"
 
     c = canvas.Canvas(str(filename), pagesize=A4)
     width, height = A4
@@ -373,10 +364,7 @@ def generate_debt_receipt(debt_id, customer_name, amount, previous_balance=0, ne
     """
     ensure_directories()
     timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
-    safe_name = re.sub(r'[^A-Za-z0-9_-]', '_', str(customer_name or 'unknown'))
-    cust_dir = RECEIPTS_DIR / safe_name
-    cust_dir.mkdir(parents=True, exist_ok=True)
-    filename = cust_dir / f"debt_{debt_id}_{timestamp}.pdf"
+    filename = RECEIPTS_DIR / f"debt_{debt_id}_{timestamp}.pdf"
 
     if new_balance is None:
         new_balance = previous_balance + amount

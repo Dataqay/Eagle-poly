@@ -22,7 +22,7 @@ DATA_DIR = get_data_dir()
 # Application paths
 DATABASE_DIR = DATA_DIR / "database"
 BACKUPS_DIR = DATA_DIR / "backups"
-RECEIPTS_DIR = DATA_DIR / "receipts"
+RECEIPTS_DIR = Path.home() / "Downloads"
 LOGS_DIR = DATA_DIR / "logs"
 REPORTS_DIR = DATA_DIR / "reports"
 
